@@ -1,0 +1,122 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Fondo */
+body {
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Formulario */
+.form-register {
+  width: 420px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+/* Título */
+.form__titulo {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Contenedor */
+.contenedor-inputs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* Grupo */
+.grupo {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Labels */
+label {
+  font-size: 14px;
+  margin-bottom: 5px;
+  color: #555;
+}
+
+/* Inputs */
+input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: 0.3s;
+  font-size: 14px;
+}
+
+/* Tamaños */
+.input-48 {
+  width: 48%;
+}
+
+.input-100 {
+  width: 100%;
+}
+
+/* Focus */
+input:focus {
+  border-color: #4facfe;
+  box-shadow: 0 0 6px rgba(79,172,254,0.4);
+  outline: none;
+}
+
+/* Botón */
+.btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px;
+  background: #4facfe;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #00c6ff;
+}
+
+/* Link */
+.form__link {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.form__link a {
+  color: #4facfe;
+  text-decoration: none;
+}
+
+.form__link a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .form-register {
+    width: 90%;
+  }
+
+  .input-48 {
+    width: 100%;
+  }
+}
